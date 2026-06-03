@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏢 Employee Attrition Predictor</h1>
+
+        <div class="result-box">
+            <h2>Prediction Result</h2>
+            <div class="result-value" style="color: {{ color }}">
+                {{ result }}
+            </div>
+            <div class="probability">
+                Attrition Probability: <strong>{{ probability }}%</strong>
+            </div>
+            <div class="meter">
+                <div class="meter-fill" style="width: {{ probability }}%; background: {{ color }};"></div>
+            </div>
+        </div>
+
+        <a href="/" class="btn">🔄 Predict Another</a>
+    </div>
+</body>
+</html>

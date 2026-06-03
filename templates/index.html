@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Attrition Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏢 Employee Attrition Predictor</h1>
+        <p class="subtitle">Predict whether an employee is likely to leave the company</p>
+
+        <form action="/predict" method="POST">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" name="age" min="18" max="60" required placeholder="e.g. 35">
+                </div>
+                <div class="form-group">
+                    <label>Distance From Home (km)</label>
+                    <input type="number" name="distance" min="1" max="30" required placeholder="e.g. 10">
+                </div>
+                <div class="form-group">
+                    <label>Monthly Income (₹)</label>
+                    <input type="number" name="monthly_income" min="1000" max="20000" required placeholder="e.g. 5000">
+                </div>
+                <div class="form-group">
+                    <label>Years at Company</label>
+                    <input type="number" name="years_at_company" min="0" max="40" required placeholder="e.g. 3">
+                </div>
+                <div class="form-group">
+                    <label>Overtime</label>
+                    <select name="overtime" required>
+                        <option value="">Select</option>
+                        <option value="1">Yes</option>
+                        <option value="0">No</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Job Satisfaction (1-4)</label>
+                    <select name="job_satisfaction" required>
+                        <option value="">Select</option>
+                        <option value="1">1 - Low</option>
+                        <option value="2">2 - Medium</option>
+                        <option value="3">3 - High</option>
+                        <option value="4">4 - Very High</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Work Life Balance (1-4)</label>
+                    <select name="work_life_balance" required>
+                        <option value="">Select</option>
+                        <option value="1">1 - Bad</option>
+                        <option value="2">2 - Good</option>
+                        <option value="3">3 - Better</option>
+                        <option value="4">4 - Best</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Number of Companies Worked</label>
+                    <input type="number" name="num_companies" min="0" max="10" required placeholder="e.g. 2">
+                </div>
+                <div class="form-group">
+                    <label>Total Working Years</label>
+                    <input type="number" name="total_working_years" min="0" max="40" required placeholder="e.g. 8">
+                </div>
+                <div class="form-group">
+                    <label>Training Times Last Year</label>
+                    <input type="number" name="training_times" min="0" max="6" required placeholder="e.g. 3">
+                </div>
+            </div>
+            <button type="submit" class="btn">Predict Attrition</button>
+        </form>
+    </div>
+</body>
+</html>
